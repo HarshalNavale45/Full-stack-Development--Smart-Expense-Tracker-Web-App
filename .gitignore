@@ -1,0 +1,17 @@
+# Dependency directories
+node_modules/
+/client/node_modules/
+/server/node_modules/
+
+# Local env files containing secrets
+.env
+/server/.env
+
+# Production builds
+/client/dist/
+
+# IDE files
+.vscode/
+.idea/
+.DS_Store
+.gemini/
